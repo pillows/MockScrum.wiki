@@ -7,7 +7,6 @@ Code Sprints
 Week 0 (Oct 1)
 
 `Matt
-
 test`
 
 
