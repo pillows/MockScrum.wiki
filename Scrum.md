@@ -6,7 +6,11 @@ Code Sprints
 
 Week 0 (Oct 1)
 
-> The test
+> Matt
+> Shelly
+> John
+> Michelle
+> Jack
 
 Week 1 (Oct 8)
 
