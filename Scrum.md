@@ -4,7 +4,9 @@ Code Sprints
 
 ***
 
-Week 0
+Week 0 (Oct 1)
+
+> The test
 
 Week 1 (Oct 8)
 
