@@ -7,9 +7,13 @@ Code Sprints
 Week 0 (Oct 1)
 
 > Matt
+
 > Shelly
+
 > John
+
 > Michelle
+
 > Jack
 
 Week 1 (Oct 8)
