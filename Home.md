@@ -1,6 +1,9 @@
 Welcome to the MockScrum wiki!
 
 Code Sprints
+
+***
+
 Week 0
 
 Week 1 (Oct 8)
