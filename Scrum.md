@@ -7,14 +7,19 @@ Code Sprints
 Week 0 (Oct 1)
 
 > Matt
+* Task 1
  
 > Shelly
+* Task 2
 
 > John
+* Task 3
 
 > Michelle
+* Task 4
 
 > Jack
+* Task 5
 
 Week 1 (Oct 8)
 
