@@ -7,19 +7,14 @@ Code Sprints
 Week 0 (Oct 1)
 
 > Matt
-* Task 1
  
 > Shelly
-* Task 2
 
 > John
-* Task 3
 
 > Michelle
-* Task 4
 
 > Jack
-* Task 5
 
 Week 1 (Oct 8)
 
@@ -31,17 +26,23 @@ Week 1 (Oct 8)
 
 * Socket.IO implementation - Lobby + Teams
 
+`Handling the lobby page and backend assigning of teams out of the given players.`
+
 > John
 
-* Socket.IO implementation - Retrieve and Assignment of icons
+* Socket.IO implementation - Retrieving and Assignment of icons
 
 > Michelle
 
-* Socket.IO implementation - Retrieve and Assignment of icons
+* Socket.IO implementation - Retrieving and Assignment of icons
+
+`Retrieving and assigning the game icons to players and the desktop version.`
 
 > Jack
 
 * Testing of Socket.IO implementations
+
+**Weeks 2 and 3 will most likely be extensions of Week 1**
 
 Week 2 (Oct 15)
 
