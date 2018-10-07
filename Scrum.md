@@ -24,14 +24,24 @@ Week 0 (Oct 1)
 Week 1 (Oct 8)
 
 > Matt
+
+* Socket.IO implementation - Lobby + Teams
  
 > Shelly
 
+* Socket.IO implementation - Lobby + Teams
+
 > John
+
+* Socket.IO implementation - Retrieve and Assignment of icons
 
 > Michelle
 
+* Socket.IO implementation - Retrieve and Assignment of icons
+
 > Jack
+
+* Testing of Socket.IO implementations
 
 Week 2 (Oct 15)
 
