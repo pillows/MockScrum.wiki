@@ -20,27 +20,23 @@ Week 1 (Oct 8)
 
 > Matt
 
-* Socket.IO implementation - Lobby + Teams
+* US-Generating a code
  
 > Shelly
 
-* Socket.IO implementation - Lobby + Teams
-
-`Handling the lobby page and backend assigning of teams out of the given players.`
+* US-Create a game #2
 
 > John
 
-* Socket.IO implementation - Retrieving and Assignment of icons
+US-Create a game #2
 
 > Michelle
 
-* Socket.IO implementation - Retrieving and Assignment of icons
-
-`Retrieving and assigning the game icons to players and the desktop version.`
+* US-Generating a code
 
 > Jack
 
-* Testing of Socket.IO implementations
+* Testing
 
 **Weeks 2 and 3 will most likely be extensions of Week 1**
 
