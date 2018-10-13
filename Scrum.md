@@ -28,7 +28,7 @@ Week 1 (Oct 8)
 
 > John
 
-US-Create a game #2
+* US-Create a game #2
 
 > Michelle
 
